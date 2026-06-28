@@ -8,6 +8,9 @@ eagle pcb files () and eagle libraries (lbr) for all our baords.
 This page is under construction and it suffers from the inactivity of the author.
 BUT:
 
+We have a teams-account for all the informarmation of the international bohlebots teams:
+https://github.com/rstiebel
+
 We are also taking part at the development of the https://github.com/CoRoSoN-Kit/CoRoSoN-Kit.
 The aktual bohlbots CoRoSoN Kit is lokated under https://github.com/ItzJannis/CoRoSoN-Package_Draft
 
